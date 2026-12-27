@@ -1,7 +1,3 @@
-# KikuVRCTan dropdown left-margin bug: every fix attempt
-
-Source gist: https://gist.github.com/MLG-SERBUR/ab69bcef9cb6db8f214e345e40f2b29d
-
 # The dropdown margin bug: every attempt to fix it
 
 The bug: opening the Mic dropdown shoved everything in the settings pane to the right, leaving a blank strip on the left. Closing the dropdown moved it back. Only the Mic dropdown did this, because its selected device name is longer than the pane is wide.

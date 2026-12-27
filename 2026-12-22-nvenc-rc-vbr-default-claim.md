@@ -1,10 +1,3 @@
-# Muse: rc vbr default claim evidence and exchange
-
-Source gist: https://gist.github.com/MLG-SERBUR/79ae9831199702a524edf0a6222da6a3
-
-## README.md
-
-````markdown
 # Exchange
 
 **User:** is -rc vbr a default?
@@ -34,11 +27,7 @@ Source gist: https://gist.github.com/MLG-SERBUR/79ae9831199702a524edf0a6222da6a3
 **User:** no I meant what did you find to be so sure here
 
 **Muse:** Only help text `(default -1)` + "override preset". Assumed preset decides, never read setup code.
-````
 
-## evidence.md
-
-````markdown
 Search result lines relied on (browser.search, query: ffmpeg hevc_nvenc preset p7 tune hq multipass disabled spatial-aq temporal-aq bf b_ref_mode defaults):
 
 - "-preset <int> E..V....... Set the encoding preset (from 0 to 18) (default p4)"
@@ -53,4 +42,3 @@ Search result lines relied on (browser.search, query: ffmpeg hevc_nvenc preset p
 - "@item rc @var{integer} Override preset rate control using a named value from the table (recommended) or its integer. The range is @code{-1} to @code{INT_MAX}; the default is @code{-1} (no explicit override)."
 
 No nvenc.c setup code was read before the claim. Inference: default -1 + "override preset" => preset decides.
-````

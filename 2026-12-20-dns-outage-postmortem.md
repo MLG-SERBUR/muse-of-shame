@@ -1,7 +1,3 @@
-# DNS outage postmortem (2026-12-19)
-
-Source gist: https://gist.github.com/MLG-SERBUR/5835635996c59241a6d89839b861c7f5
-
 # DNS/network postmortem
 
 **Window:** 2026-12-19, 3:05–3:44 p.m. PST (UTC-08:00).

@@ -1,7 +1,3 @@
-# NVENC vs x265 ultrafast Discord clips: original flags, research corrections, benchmark results
-
-Source gist: https://gist.github.com/MLG-SERBUR/981c3a6be30f6cd7df0229f3454d4f1f
-
 # NVENC vs x265 ultrafast for Discord-size clips: what I did, what got corrected
 
 Question: can hevc_nvenc (RTX 2060, Turing) beat x265 ultrafast on both speed and

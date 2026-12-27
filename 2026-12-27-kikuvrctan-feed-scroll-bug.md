@@ -1,7 +1,3 @@
-# KikuVRCTan feed scroll bug: every fix attempt
-
-Source gist: https://gist.github.com/MLG-SERBUR/ef85129e756619f4dca8d3281733b2f6
-
 # The feed scroll bug: every attempt to fix it
 
 The bug: the feed showed newest entries at the top because keeping new entries pinned at the bottom of a chronological list kept breaking. Reverse order is hard to skim.
