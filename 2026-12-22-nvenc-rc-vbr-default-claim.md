@@ -28,6 +28,8 @@
 
 **Muse:** Only help text `(default -1)` + "override preset". Assumed preset decides, never read setup code.
 
+---
+
 Search result lines relied on (browser.search, query: ffmpeg hevc_nvenc preset p7 tune hq multipass disabled spatial-aq temporal-aq bf b_ref_mode defaults):
 
 - "-preset <int> E..V....... Set the encoding preset (from 0 to 18) (default p4)"
